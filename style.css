@@ -1,0 +1,124 @@
+/* Style repris du TP4 (partie 2) */
+#table_container {
+	width: 70%;
+	margin: auto;
+	font-family: Calibri, Arial, sans-serif;
+	font-size: 13px;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+th {
+	background-color: #0277bd;
+	color: white;
+	padding: 8px;
+	font-size: 12px;
+}
+
+td {
+	padding: 6px;
+	border-bottom: 1px solid #ddd;
+}
+
+.col_number {
+	width: 60px;
+	text-align: center;
+}
+
+.col_text {
+	text-align: left;
+}
+
+.col_chkbox {
+	width: 60px;
+	text-align: center;
+}
+
+#container_summary {
+	display: flex;
+	justify-content: space-between;
+	background-color: #eee;
+	color: #555;
+	font-size: 12px;
+	padding: 8px;
+	margin-bottom: 5px;
+}
+
+#container_summary p {
+	margin: 0;
+}
+
+/* Boutons de la page principale (ce sont des liens maintenant) */
+#container_btn {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 10px;
+}
+
+#container_btn a {
+	margin-left: 5px;
+}
+
+.btn-add, .btn-del, .btn-consol {
+	color: white;
+	font-weight: bold;
+	padding: 6px 10px;
+	text-decoration: none;
+}
+
+.btn-add {
+	background-color: #22b14c;
+}
+
+.btn-del {
+	background-color: red;
+}
+
+.btn-consol {
+	background-color: #b8860b;
+}
+
+/* Pages formAdd, formDelete et dataJson */
+#form_container, #json_container {
+	width: 300px;
+	margin: 30px auto;
+	padding: 20px;
+	border: 2px solid black;
+	font-family: Calibri, Arial, sans-serif;
+	font-size: 14px;
+}
+
+.form_group {
+	margin-bottom: 12px;
+}
+
+.form_label {
+	font-weight: bold;
+	margin-right: 3px;
+}
+
+.form_field {
+	padding: 3px;
+	border: 1px solid #aaa;
+}
+
+.form_btn {
+	text-align: center;
+	margin-top: 15px;
+}
+
+.btn-form {
+	display: inline-block;
+	background-color: #0070c0;
+	color: white;
+	border: none;
+	padding: 7px 15px;
+	font-family: inherit;
+	font-size: 14px;
+	font-weight: bold;
+	text-decoration: none;
+	cursor: pointer;
+}
